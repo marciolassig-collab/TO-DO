@@ -9,7 +9,7 @@ async function connectDB(){
         driver: sqlite3.Database
     });
 
-    return db;
+    return db;j
 }
 
 connectDB();
